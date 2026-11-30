@@ -18,8 +18,8 @@
 title               : Jill P. Naiman
 description         : >-
                       I am definitely not a corgi!
-baseurl             : "jnaiman2222.github.io"   # Leave as empty quotes if you are hosting your site at <your-username>.github.io directly,
-#                            otherwise it will be hosted at <your-username>.github.io/{{base_url}}
+baseurl             : "/jnaiman2222.github.io"   # Leave as empty quotes if you are hosting your site at <your-username>.github.io directly,
+#                            otherwise it will be hosted at <your-username>.github.io/{{base_url}} -- like /jnaiman2222.github.io
 repository          :      # Change to your GitHub username -- for example, I would put "jnaiman" without the quotes after the ":" here.
 #                            Used to find the repositories you list in about_me/remote_repos.yml (if empty, "author: github" below is used)
 open_new_tab        : false   # Opens external URLs in new tab (works for posts, projects and navbar only)
